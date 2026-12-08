@@ -1,0 +1,43 @@
+name: Sync Portfolio from Notion
+
+on:
+  schedule:
+    # Auto-sync every 30 minutes
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [notion-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-notion
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch latest Notion portfolio data
+        run: node scripts/sync-notion.mjs
+
+      - name: Commit & push if Notion changed
+        run: |
+          if git diff --quiet data/portfolio.json; then
+            echo "No changes from Notion. Skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/portfolio.json
+          git commit -m "chore(sync): update portfolio data from Notion"
+          git push

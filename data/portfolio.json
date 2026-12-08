@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "sourceUrl": "https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc",
+    "pageId": "c0369d3a-6f44-82e3-bf98-815a30e076fc",
+    "spaceId": "abf4a724-99b9-4b05-aae7-decd9126e5ba",
+    "lastSyncedAt": "2026-12-08T08:46:13.930Z",
+    "counts": {
+      "projects": 25,
+      "coreSkills": 10,
+      "tools": 8,
+      "certifications": 7,
+      "services": 3,
+      "sampleWork": 4,
+      "learningResources": 4
+    }
+  },
+  "profile": {
+    "name": "Lutvi Abdullah",
+    "nickname": "Upi",
+    "location": "Jakarta, Indonesia",
+    "email": "lutvi.abd88@gmail.com",
+    "bio": "Hi! i’m Lutvi Abdullah, you can call me upi! i’m a strategic partnership and sustainability professional leveraging a 450+ stakeholder network across government, nonprofit, and corporate sectors. Combines expertise in MERL program management, policy frameworks, and human factors to translate complex data into actionable policy briefs and high-impact sustainability solutions. \n\nRecognized for delivering measurable environmental impact, including achieving a 45% reduction in organizational waste and spearheading community initiatives across Jabodetabek that mobilized 500+ households to produce 200 kg of organic fertilizer.\n\n📍 Location: Jakarta, Indonesia",
+    "notionUrl": "https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc",
+    "linkedinUrl": "https://www.linkedin.com/in/lutviabdullah/",
+    "githubUrl": "https://github.com/lutviabdullah",
+    "tableauUrl": "https://public.tableau.com/app/profile/lutvi.abdullah/vizzes",
+    "instagramUrl": "https://www.instagram.com/lutviabd/",
+    "socialLinks": [
+      {
+        "label": "Tableau Viz",
+        "url": "https://public.tableau.com/app/profile/lutvi.abdullah/vizzes"
+      },
+      {
+        "label": "lutviabdullah",
+        "url": "https://www.linkedin.com/in/lutviabdullah/"
+      },
+      {
+        "label": "lutviabd",
+        "url": "https://www.instagram.com/lutviabd/"
+      },
+      {
+        "label": "github.data.analytics",
+        "url": "https://github.com/lutviabdullah"
+      },
+      {
+        "label": "Behance.Campaign",
+        "url": "https://www.behance.net/lutviabdullah1"
+      },
+      {
+        "label": "T-Shaped Portfolio",
+        "url": "https://sites.google.com/view/lutviabdullah"
+      },
+      {
+        "label": "HealthSci&Nutr Portfolio",
+        "url": "https://website.beacons.ai/lutviabdullah"
+      },
+      {
+        "label": "Google Scholars Cited",
+        "url": "https://scholar.google.co.id/citations?user=Sfmie5YAAAAJ&hl=id"
+      },
+      {
+        "label": "ResearchGate Papers",
+        "url": "https://www.researchgate.net/profile/Lutvi-Abdullah?ev=hdr_xprf"
+      },
+      {
+        "label": "F&N + CGS Yonsei Univ - Academia",
+        "url": "https://yonsei.academia.edu/LutviAbdullah"
+      },
+      {
+        "label": "Data Analytics Projects",
+        "url": "https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc"
+      },
+      {
+        "label": "Wellness Corporate Public Health",
+        "url": "https://linktr.ee/lutviabdullah"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "3e469d3a-6f44-800c-8a0b-f4ef1b5f5beb",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Policy Management & Analytics",
+      "metric": "2.84 / 5 rating",
+      "title": "Customer Experience Using EDA - Analytics",
+      "description": "10-city satisfaction & NPS churn diagnostics; flagged Yogyakarta (Rp80M+, −80 NPS) vs Denpasar (+28.6).",
+      "tools": [
+        "Python",
+        "Excel"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Customer-Experience-Using-EDA-Analytics-3e469d3a6f44800c8a0bf4ef1b5f5beb",
+      "extraLinks": [],
+      "lastEditedTime": 1790160213801
+    },
+    {
+      "id": "3e469d3a-6f44-80ac-8047-d1c1dea87b08",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "E-commerce",
+      "metric": "Rp150k AOV",
+      "title": "Performance Analytics - EDA & Decision Analytics",
+      "description": "Margin optimization, ARIMA daily forecast, Instagram Ads (84 orders), and email/WA (~26% margin) analysis.",
+      "tools": [
+        "Python",
+        "Excel"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Performance-Analytics-EDA-Decision-Analytics-3e469d3a6f4480ac8047d1c1dea87b08",
+      "extraLinks": [],
+      "lastEditedTime": 1790160613266
+    },
+    {
+      "id": "3de69d3a-6f44-808b-a272-ea6173abd002",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Policy Management & Analytics",
+      "metric": "428 records",
+      "title": "MERL - Data Governance Specialist Project",
+      "description": "DAMA-DMBOK procedures, RACI, RBAC, metadata dictionary, audit logs, and Google Sheets early-warning dashboard.",
+      "tools": [
+        "DAMA-DMBOK",
+        "Python",
+        "Google Sheets"
+      ],
+      "url": "https://trail-syringa-042.notion.site/MERL-Data-Governance-Specialist-Project-3de69d3a6f44808ba272ea6173abd002",
+      "extraLinks": [],
+      "lastEditedTime": 1790160886600
+    },
+    {
+      "id": "3e469d3a-6f44-8036-afc1-e0549e3bc3d8",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Health & Medicine",
+      "metric": "77.27% acc.",
+      "title": "Machine Learning in Health Predictive Analytics",
+      "description": "Linear SVM diabetes classification on PIMA dataset (768 records, StandardScaler, single-row inference demo).",
+      "tools": [
+        "Python",
+        "scikit-learn",
+        "SVM"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Machine-Learning-in-Health-Predictive-Analytics-3e469d3a6f448036afc1e0549e3bc3d8",
+      "extraLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lutviabdullah/MLDiabetes"
+        }
+      ],
+      "lastEditedTime": 1790159956971
+    },
+    {
+      "id": "3dd69d3a-6f44-802c-884b-c3b839542840",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Food & Beverages",
+      "metric": "r = 0.88",
+      "title": "CSA - Business Process Analysis",
+      "description": "2023–2025 Coffee Shop X loyalty analysis; frequency tiers & checkout bundles targeting +20–25% 12-mo CLV.",
+      "tools": [
+        "Python",
+        "Agile Scrum"
+      ],
+      "url": "https://trail-syringa-042.notion.site/CSA-Business-Process-Analysis-3dd69d3a6f44802c884bc3b839542840",
+      "extraLinks": [],
+      "lastEditedTime": 1789646729600
+    },
+    {
+      "id": "3d969d3a-6f44-80ec-a202-c45d268ce0d2",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Nutritional Sciences",
+      "metric": "16.14% beef",
+      "title": "Relationship Between Food & Nutrition To Psychology Effect on Human Adult",
+      "description": "Power BI nutrition standardization and star-schema model linking dietary intake to PHQ-9 & GAD-7.",
+      "tools": [
+        "Power BI",
+        "SQL Server",
+        "Python"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Relationship-Between-Food-Nutrition-To-Psychology-Effect-on-Human-Adult-3d969d3a6f4480eca202c45d268ce0d2",
+      "extraLinks": [],
+      "lastEditedTime": 1789239124105
+    },
+    {
+      "id": "21c69d3a-6f44-8278-944d-01e7a9ac610e",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Sustainability",
+      "metric": "−40% plastic",
+      "title": "Sustainability Analyst at Super Indo",
+      "description": "Pilah Sampah waste-sorting ESG tracking and National Waste Campaign across >500 Lion Super Indo colleagues.",
+      "tools": [
+        "Excel",
+        "Python",
+        "Jira"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Sustainability-Analyst-at-Super-Indo-21c69d3a6f448278944d01e7a9ac610e",
+      "extraLinks": [],
+      "lastEditedTime": 1789203300642
+    },
+    {
+      "id": "a7d69d3a-6f44-8386-b709-019d95eb841b",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Export - Import",
+      "metric": "320+ network",
+      "title": "ESG Specialist / Circular Strategis at PT Kola Borasi",
+      "description": "Cross-border MY–ID stakeholder coordination, 100% env. compliance, circular standards, and IFRS S1 (70%).",
+      "tools": [
+        "IFRS S1",
+        "Python",
+        "SQL"
+      ],
+      "url": "https://trail-syringa-042.notion.site/ESG-Specialist-Circular-Strategis-at-PT-Kola-Borasi-a7d69d3a6f448386b709019d95eb841b",
+      "extraLinks": [],
+      "lastEditedTime": 1789203843985
+    },
+    {
+      "id": "3f569d3a-6f44-800d-b155-d864677c5ab3",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Featured",
+      "metric": "155 menu items",
+      "title": "Food Winter Analysis",
+      "description": "Pricing tiers, seasonal popularity, cross-selling, classification evaluation, and circular organic-waste strategy.",
+      "tools": [
+        "EDA",
+        "Classification",
+        "MERL"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Food-Winter-Analysis-3f569d3a6f44800db155d864677c5ab3",
+      "extraLinks": [],
+      "lastEditedTime": 1791633807316
+    },
+    {
+      "id": "3ee69d3a-6f44-80c9-ae57-e5d5c2af3e59",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "Food & Beverages",
+      "metric": "Rp237.7M",
+      "title": "SQL Analytics - EDA, Food Canteen & Transaction",
+      "description": "30,000+ POS records over 10 months; QRIS (~70% revenue) vs cash and top SKU rankings on Databricks.",
+      "tools": [
+        "SQL",
+        "Databricks",
+        "Python"
+      ],
+      "url": "https://trail-syringa-042.notion.site/SQL-Analytics-EDA-Food-Canteen-Transaction-3ee69d3a6f4480c9ae57e5d5c2af3e59",
+      "extraLinks": [
+        {
+          "label": "Databricks",
+          "url": "https://dbc-9705a9bc-09e5.cloud.databricks.com/editor/queries/1586581741834038?o=7474655614162737"
+        }
+      ],
+      "lastEditedTime": 1791027486738
+    },
+    {
+      "id": "3e769d3a-6f44-8082-bff1-d1cd348e59cf",
+      "category": "featured",
+      "categoryLabel": "Featured",
+      "domain": "E-commerce",
+      "metric": "r = 0.924",
+      "title": "Sales Analytics - EDA & Strategy Decision",
+      "description": "36-month OLS regression (~19% YoY growth, US$130k→>US$225k, US$4,530 lift per promoted product).",
+      "tools": [
+        "Python",
+        "Excel",
+        "OLS"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Sales-Analytics-EDA-Strategy-Decision-3e769d3a6f448082bff1d1cd348e59cf",
+      "extraLinks": [],
+      "lastEditedTime": 1790445324872
+    },
+    {
+      "id": "3fc69d3a-6f44-8036-8740-ed6f4f362303",
+      "category": "ml",
+      "categoryLabel": "AI & ML",
+      "domain": "AI & ML",
+      "metric": "−63.1% carbon",
+      "title": "Machine Learning - Food Systems",
+      "description": "245 Australian region-year records (1990–2024) + 2029 projections; +144% farm income vs −10.1% emissions.",
+      "tools": [
+        "Python",
+        "Panel Data"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Machine-Learning-Food-Systems-3fc69d3a6f4480368740ed6f4f362303",
+      "extraLinks": [],
+      "lastEditedTime": 1792242410479
+    },
+    {
+      "id": "3fc69d3a-6f44-8044-82b8-dbb6fb4b39c1",
+      "category": "ml",
+      "categoryLabel": "AI & ML",
+      "domain": "AI & ML",
+      "metric": "2.20% MAPE",
+      "title": "Machine Learning - Sales Performance",
+      "description": "Multiplicative Holt–Winters (Rp7.66M MAE) vs Seasonal Naive & Naive baselines for 2026 forecasts.",
+      "tools": [
+        "Holt–Winters",
+        "Time-Series"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Machine-Learning-Sales-Performance-3fc69d3a6f44804482b8dbb6fb4b39c1",
+      "extraLinks": [],
+      "lastEditedTime": 1792242304350
+    },
+    {
+      "id": "3fc69d3a-6f44-8029-aa50-f37213794aab",
+      "category": "ml",
+      "categoryLabel": "AI & ML",
+      "domain": "AI & ML",
+      "metric": "119 / 154 test",
+      "title": "Machine Learning - Diabetes Prediction",
+      "description": "Data quality audit, glucose/BMI separation, StandardScaler, and Linear SVM benchmark (77.27% test accuracy).",
+      "tools": [
+        "Python",
+        "StandardScaler",
+        "SVM"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Machine-Learning-Diabetes-Prediction-3fc69d3a6f448029aa50f37213794aab",
+      "extraLinks": [],
+      "lastEditedTime": 1792243320680
+    },
+    {
+      "id": "3f569d3a-6f44-80a1-a615-d213ac17ace6",
+      "category": "dashboards",
+      "categoryLabel": "Dashboards",
+      "domain": "Dashboards",
+      "metric": "Oct 2026",
+      "title": "Dashboard - Product Sales FMCG 2026",
+      "description": "Documented Dashboards case study in Notion.",
+      "tools": [
+        "Dashboards"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Dashboard-Product-Sales-FMCG-2026-3f569d3a6f4480a1a615d213ac17ace6",
+      "extraLinks": [],
+      "lastEditedTime": 1791652412436
+    },
+    {
+      "id": "3f569d3a-6f44-80dc-9f5e-fa49dc1b7466",
+      "category": "dashboards",
+      "categoryLabel": "Dashboards",
+      "domain": "Dashboards",
+      "metric": "Oct 2026",
+      "title": "Dashboard Project Management",
+      "description": "Documented Dashboards case study in Notion.",
+      "tools": [
+        "Dashboards"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Dashboard-Project-Management-3f569d3a6f4480dc9f5efa49dc1b7466",
+      "extraLinks": [],
+      "lastEditedTime": 1791652424532
+    },
+    {
+      "id": "3fa69d3a-6f44-80c4-9108-f758757a093f",
+      "category": "dashboards",
+      "categoryLabel": "Dashboards",
+      "domain": "Dashboards",
+      "metric": "Oct 2026",
+      "title": "Dashboard - Pemantauan Status Balita - May 2026",
+      "description": "Documented Dashboards case study in Notion.",
+      "tools": [
+        "Dashboards"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Dashboard-Pemantauan-Status-Balita-May-2026-3fa69d3a6f4480c49108f758757a093f",
+      "extraLinks": [],
+      "lastEditedTime": 1792067737125
+    },
+    {
+      "id": "3fa69d3a-6f44-80cb-8a0b-c01573232fb3",
+      "category": "dashboards",
+      "categoryLabel": "Dashboards",
+      "domain": "Dashboards",
+      "metric": "Oct 2026",
+      "title": "Dashboard Pemantauan Status Balita - July 2026",
+      "description": "Documented Dashboards case study in Notion.",
+      "tools": [
+        "Dashboards"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Dashboard-Pemantauan-Status-Balita-July-2026-3fa69d3a6f4480cb8a0bc01573232fb3",
+      "extraLinks": [],
+      "lastEditedTime": 1792067766989
+    },
+    {
+      "id": "3fa69d3a-6f44-80d3-8ba1-e8c6674c088d",
+      "category": "dashboards",
+      "categoryLabel": "Dashboards",
+      "domain": "Dashboards",
+      "metric": "Oct 2026",
+      "title": "Dashboard - Pemantauan Status Balita - June 2026",
+      "description": "Documented Dashboards case study in Notion.",
+      "tools": [
+        "Dashboards"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Dashboard-Pemantauan-Status-Balita-June-2026-3fa69d3a6f4480d38ba1e8c6674c088d",
+      "extraLinks": [],
+      "lastEditedTime": 1792067820087
+    },
+    {
+      "id": "3f469d3a-6f44-8078-9f3c-f4ebbd30031f",
+      "category": "excel",
+      "categoryLabel": "Excel",
+      "domain": "Excel",
+      "metric": "3k–4k units/reg",
+      "title": "Sales Product Performance by Region",
+      "description": "Regional revenue, order value, and volume benchmark (tablets, laptops, printers led; Store D topped Central).",
+      "tools": [
+        "Excel",
+        "Tableau"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Sales-Product-Performance-by-Region-3f469d3a6f4480789f3cf4ebbd30031f",
+      "extraLinks": [],
+      "lastEditedTime": 1791634217296
+    },
+    {
+      "id": "3f469d3a-6f44-8014-bab9-d31fbae6a899",
+      "category": "excel",
+      "categoryLabel": "Excel",
+      "domain": "Excel",
+      "metric": "22 days mode",
+      "title": "Project Report by Performance",
+      "description": "Tracks workload, project success, duration (22, 27, 35 days), and open tasks across Marketing, Training & Support.",
+      "tools": [
+        "Excel",
+        "Tableau"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Project-Report-by-Performance-3f469d3a6f448014bab9d31fbae6a899",
+      "extraLinks": [],
+      "lastEditedTime": 1791634230781
+    },
+    {
+      "id": "3f569d3a-6f44-80cf-8f46-e0c296cccdd9",
+      "category": "excel",
+      "categoryLabel": "Excel",
+      "domain": "Excel",
+      "metric": "5.05M units",
+      "title": "1000 Sales Records By World Map",
+      "description": "Global consumer goods revenue (>1.32B), profit (391.2M), and AOV spikes (2010–2017) led by Sub-Saharan Africa & Europe.",
+      "tools": [
+        "Excel",
+        "Tableau"
+      ],
+      "url": "https://trail-syringa-042.notion.site/1000-Sales-Records-By-World-Map-3f569d3a6f4480cf8f46e0c296cccdd9",
+      "extraLinks": [],
+      "lastEditedTime": 1791634241489
+    },
+    {
+      "id": "3f569d3a-6f44-8038-a540-da820cdd711c",
+      "category": "sql",
+      "categoryLabel": "SQL",
+      "domain": "SQL",
+      "metric": "10 months",
+      "title": "Food Canteen Analysis",
+      "description": "SQL time-series aggregation and menu ranking over canteen POS records for inventory and financial planning.",
+      "tools": [
+        "SQL",
+        "Databricks"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Food-Canteen-Analysis-3f569d3a6f448038a540da820cdd711c",
+      "extraLinks": [
+        {
+          "label": "Databricks",
+          "url": "https://dbc-9705a9bc-09e5.cloud.databricks.com/editor/queries/1586581741834038?o=7474655614162737"
+        }
+      ],
+      "lastEditedTime": 1791633582898
+    },
+    {
+      "id": "3fa69d3a-6f44-80f9-8c04-d9d8a484ac32",
+      "category": "decks",
+      "categoryLabel": "Decks",
+      "domain": "Case Study Deck",
+      "metric": "Deck + Notebook",
+      "title": "Food Winter - Data Analysis",
+      "description": "Presentation deck and companion analytical notebook for Food Winter - Data Analysis.",
+      "tools": [
+        "PDF Deck",
+        "Jupyter"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Food-Winter-Data-Analysis-3fa69d3a6f4480f98c04d9d8a484ac32",
+      "extraLinks": [],
+      "lastEditedTime": 1792072340977
+    },
+    {
+      "id": "3fa69d3a-6f44-80a2-b24e-d75478e58b44",
+      "category": "decks",
+      "categoryLabel": "Decks",
+      "domain": "Case Study Deck",
+      "metric": "Deck + Notebook",
+      "title": "Mall Cakrawala Analysis",
+      "description": "Presentation deck and companion analytical notebook for Mall Cakrawala Analysis.",
+      "tools": [
+        "PDF Deck",
+        "Jupyter"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Mall-Cakrawala-Analysis-3fa69d3a6f4480a2b24ed75478e58b44",
+      "extraLinks": [],
+      "lastEditedTime": 1792072441683
+    }
+  ],
+  "skills": {
+    "core": [
+      {
+        "id": "38c69d3a-6f44-83c6-a50b-81f2ffb225ec",
+        "name": "Business Analysis",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Business-Analysis-38c69d3a6f4483c6a50b81f2ffb225ec"
+      },
+      {
+        "id": "1ec69d3a-6f44-839b-8bb2-01c6329ab659",
+        "name": "Microsoft Excel",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Microsoft-Excel-1ec69d3a6f44839b8bb201c6329ab659"
+      },
+      {
+        "id": "92e69d3a-6f44-831b-8664-0145ae6f8db8",
+        "name": "ESG Reporting",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/ESG-Reporting-92e69d3a6f44831b86640145ae6f8db8"
+      },
+      {
+        "id": "e7f69d3a-6f44-824a-9567-8145d9c0b8d2",
+        "name": "Project Management",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Project-Management-e7f69d3a6f44824a95678145d9c0b8d2"
+      },
+      {
+        "id": "35269d3a-6f44-824e-b94c-816950a7d311",
+        "name": "SQL",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/SQL-35269d3a6f44824eb94c816950a7d311"
+      },
+      {
+        "id": "3d969d3a-6f44-8044-bea1-c755d2d9b42b",
+        "name": "Python",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Python-3d969d3a6f448044bea1c755d2d9b42b"
+      },
+      {
+        "id": "3d969d3a-6f44-80c6-a2a3-d8eeeb06b07c",
+        "name": "Program Management",
+        "tag": "Skill",
+        "domain": "",
+        "featured": true,
+        "url": "https://trail-syringa-042.notion.site/Program-Management-3d969d3a6f4480c6a2a3d8eeeb06b07c"
+      },
+      {
+        "id": "3e469d3a-6f44-8058-aeb3-e69b365dce1e",
+        "name": "Social Decision & Analytics",
+        "tag": "Skill",
+        "domain": "",
+        "featured": true,
+        "url": "https://trail-syringa-042.notion.site/Social-Decision-Analytics-3e469d3a6f448058aeb3e69b365dce1e"
+      },
+      {
+        "id": "3e769d3a-6f44-8006-8ed7-de5e43d7dcc1",
+        "name": "Critical Analytics",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Critical-Analytics-3e769d3a6f4480068ed7de5e43d7dcc1"
+      },
+      {
+        "id": "3e769d3a-6f44-80f9-828f-d338267d6230",
+        "name": "Power BI / Tableau",
+        "tag": "Skill",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Power-BI-Tableau-3e769d3a6f4480f9828fd338267d6230"
+      }
+    ],
+    "tools": [
+      {
+        "id": "3d969d3a-6f44-8001-b690-e4cf020a70a3",
+        "name": "Canva",
+        "tag": "Tools",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Canva-3d969d3a6f448001b690e4cf020a70a3"
+      },
+      {
+        "id": "3d969d3a-6f44-80a0-8de0-e594f93e24a8",
+        "name": "Jupyter NoteBook",
+        "tag": "Tools",
+        "domain": "",
+        "featured": true,
+        "url": "https://trail-syringa-042.notion.site/Jupyter-NoteBook-3d969d3a6f4480a08de0e594f93e24a8"
+      },
+      {
+        "id": "95d69d3a-6f44-8323-99d9-0170b65728ec",
+        "name": "Google Collab",
+        "tag": "Tools",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Google-Collab-95d69d3a6f44832399d90170b65728ec"
+      },
+      {
+        "id": "41f69d3a-6f44-8361-929e-01ece3df4207",
+        "name": "Notion",
+        "tag": "Tools",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Notion-41f69d3a6f448361929e01ece3df4207"
+      },
+      {
+        "id": "63769d3a-6f44-8323-81ad-0188a3e30681",
+        "name": "Lucidchart",
+        "tag": "Tools",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Lucidchart-63769d3a6f44832381ad0188a3e30681"
+      },
+      {
+        "id": "eac69d3a-6f44-836d-884c-81c2c32c6232",
+        "name": "Figma",
+        "tag": "Tools",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/Figma-eac69d3a6f44836d884c81c2c32c6232"
+      },
+      {
+        "id": "d6f69d3a-6f44-8215-82c7-81b44a32418e",
+        "name": "JIRA",
+        "tag": "Tools",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/JIRA-d6f69d3a6f44821582c781b44a32418e"
+      },
+      {
+        "id": "2c169d3a-6f44-835b-b06b-810c5882077c",
+        "name": "VS Code / R / SPSS",
+        "tag": "Tools",
+        "domain": "",
+        "featured": false,
+        "url": "https://trail-syringa-042.notion.site/VS-Code-R-SPSS-2c169d3a6f44835bb06b810c5882077c"
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "id": "3f569d3a-6f44-8027-8cb4-c882eb6a4d77",
+      "title": "Certification Behavioral Science & Decision Policy",
+      "issued": "",
+      "url": "https://trail-syringa-042.notion.site/Certification-Behavioral-Science-Decision-Policy-3f569d3a6f4480278cb4c882eb6a4d77"
+    },
+    {
+      "id": "3f569d3a-6f44-80b0-9841-e32e5ad1c733",
+      "title": "Certification in ESG Reporting",
+      "issued": "",
+      "url": "https://trail-syringa-042.notion.site/Certification-in-ESG-Reporting-3f569d3a6f4480b09841e32e5ad1c733"
+    },
+    {
+      "id": "3f569d3a-6f44-8091-aba7-c911f4da1457",
+      "title": "Food System & Nutrition Policy",
+      "issued": "",
+      "url": "https://trail-syringa-042.notion.site/Food-System-Nutrition-Policy-3f569d3a6f448091aba7c911f4da1457"
+    },
+    {
+      "id": "3f569d3a-6f44-804f-b9c6-f7dc0fee1736",
+      "title": "Certification in Business Intelligence Analyst",
+      "issued": "",
+      "url": "https://trail-syringa-042.notion.site/Certification-in-Business-Intelligence-Analyst-3f569d3a6f44804fb9c6f7dc0fee1736"
+    },
+    {
+      "id": "3f569d3a-6f44-8067-b108-c9739daa57d3",
+      "title": "Certification Artificial Intelligence Analytics",
+      "issued": "",
+      "url": "https://trail-syringa-042.notion.site/Certification-Artificial-Intelligence-Analytics-3f569d3a6f448067b108c9739daa57d3"
+    },
+    {
+      "id": "3f569d3a-6f44-80ea-ae19-f8c816a784e1",
+      "title": "Certification Data Science & Business Analytics",
+      "issued": "",
+      "url": "https://trail-syringa-042.notion.site/Certification-Data-Science-Business-Analytics-3f569d3a6f4480eaae19f8c816a784e1"
+    },
+    {
+      "id": "3fd69d3a-6f44-802b-9bdc-db44c1954561",
+      "title": "Writing Opinion",
+      "issued": "",
+      "url": "https://trail-syringa-042.notion.site/Writing-Opinion-3fd69d3a6f44802b9bdcdb44c1954561"
+    }
+  ],
+  "services": [
+    {
+      "number": "01",
+      "title": "Requirements Review & Gap Analysis",
+      "description": "Whether you're starting a new ESG initiative or refining an existing program, I’ll help uncover missing pieces and refine your scope for delivery success.",
+      "features": [
+        "End-to-End requirement Program",
+        "Gap identification vs. business goals",
+        "Prioritized recommendation list"
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Functional Specification & Solution Decision",
+      "description": "Need help translating Complex data business needs into clear insight and deciison for stakeholders? I’ll work with your team to ensure alignment and clarity.",
+      "features": [
+        "Business & functional requirements documentation",
+        "Workflow mapping (BPMN, Use Case, etc.)",
+        "Decision Analytics"
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Ongoing Analyst Service",
+      "description": "Bring in an experienced ESG Specialist and Business Analyst without the overhead of a full-time hire. Perfect for startups or scaling teams..",
+      "features": [
+        "Set policy recommendations aligned with organizational culture",
+        "Stakeholder coordination and sprint support",
+        "ESG & CSR planning and reporting"
+      ]
+    }
+  ],
+  "sampleWork": [
+    {
+      "label": "Business Analytics & Decision",
+      "fileLabel": "Performance_Analysis",
+      "url": "https://drive.google.com/file/d/1TLQZMw9qh-AsUOTgSp2rNQ5r9an4CU5y/view"
+    },
+    {
+      "label": "National Campaign",
+      "fileLabel": "Nat_Campaign",
+      "url": "https://drive.google.com/file/d/1lrLTvaxEj9GLlIpTURSrXQ4b4nHwYm_k/view"
+    },
+    {
+      "label": "ESG Initatives",
+      "fileLabel": "Mini Case_Analyst",
+      "url": "https://drive.google.com/file/d/1Jkx-pMk-9P5zxOU-tiYV87248OSaMiG0/view"
+    },
+    {
+      "label": "Policy Brief",
+      "fileLabel": "Nutrition_Policy",
+      "url": "https://drive.google.com/file/d/1KSEtdVxZEE4Qqdxe_v3KsGB2zY6RO7D8/view"
+    }
+  ],
+  "learningResources": [
+    {
+      "topic": "Basic Mathematics",
+      "label": "Learn Basic Math!",
+      "url": "https://www.youtube.com/watch?v=ztsV9O3H6Gc&list=PL_dmWfW-ojWniVBZXlvKm5UUJf4jMqQvx"
+    },
+    {
+      "topic": "Basic Excel",
+      "label": "Exploratory Basic Excel!",
+      "url": "https://www.youtube.com/watch?v=UPnlqzNWKrw&list=PLlKpQrBME6xLDnoK7OovAVVsGNV55MS3K"
+    },
+    {
+      "topic": "Basic SQL",
+      "label": "Deep Dive SQL",
+      "url": "https://www.youtube.com/watch?v=xYBclb-sYQ4"
+    },
+    {
+      "topic": "Advanced Python for Data Analytics",
+      "label": "Python for Data Analytics",
+      "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI"
+    }
+  ],
+  "notionExperienceNotes": []
+}
