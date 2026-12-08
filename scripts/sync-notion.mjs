@@ -1,12 +1,10 @@
 #!/usr/bin/env node
 /**
- * Notion -> GitHub Pages Portfolio Full-Sync Script
- * -------------------------------------------------
+ * Notion -> GitHub Pages Portfolio Full-Sync Script (Hardened)
+ * ------------------------------------------------------------
  * Fetches the live public Notion page:
  *   https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc
- * and writes structured JSON to data/portfolio.json so the static portfolio
- * automatically reflects any edits, new projects, skills, certifications,
- * services, sample work PDFs, learning links, bio, or email updates in Notion.
+ * and writes structured JSON to data/portfolio.json with fail-safe validation.
  *
  * Requirements: Node.js 18+ (zero external npm packages required, no API key needed).
  */
@@ -22,6 +20,7 @@ const OUTPUT_PATH = path.join(ROOT_DIR, "data", "portfolio.json");
 const NOTION_SITE = process.env.NOTION_SITE || "https://trail-syringa-042.notion.site";
 const ROOT_PAGE_ID = process.env.NOTION_PAGE_ID || "c0369d3a-6f44-82e3-bf98-815a30e076fc";
 const NOTION_SOURCE_URL = `${NOTION_SITE}/Portfolio-in-Data-Analytics-${ROOT_PAGE_ID.replace(/-/g, "")}`;
+const MIN_EXPECTED_PROJECTS = 10;
 
 const KNOWN_COLLECTIONS = {
   featured: { blockId: "14069d3a-6f44-83e5-8b27-81958101e0fc", label: "Featured" },
@@ -73,9 +72,10 @@ async function notionPost(endpoint, body) {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "User-Agent": "lutviabdullah-portfolio-sync/1.0"
+      "User-Agent": "lutviabdullah-portfolio-sync/1.1"
     },
-    body: JSON.stringify(body)
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(15000)
   });
   if (!res.ok) {
     throw new Error(`Notion API ${endpoint} failed with HTTP ${res.status}`);
@@ -245,7 +245,6 @@ function findBlocksUnderHeading(rootContent, blocks, headingMatch) {
 }
 
 function extractServices(blocks) {
-  // Services live inside the 3-column callout under "What I offer"
   const services = [];
   for (const rec of Object.values(blocks)) {
     const b = unwrap(rec);
@@ -315,14 +314,13 @@ async function extractToggleData(blocks, toggleTitleRegex) {
 
 async function sync() {
   console.log(`[sync-notion] Fetching root page ${ROOT_PAGE_ID} from ${NOTION_SITE}...`);
-  const { blocks, collections, views } = await loadPageChunks(ROOT_PAGE_ID, 15);
+  const { blocks, views } = await loadPageChunks(ROOT_PAGE_ID, 15);
   const root = unwrap(blocks[ROOT_PAGE_ID]);
   if (!root) throw new Error("Failed to load Notion root page.");
 
   const spaceId = root.space_id || "abf4a724-99b9-4b05-aae7-decd9126e5ba";
   const rootContent = root.content || [];
 
-  // Map collection_view block -> { collectionId, viewIds, viewsByName }
   const cvMap = new Map();
   for (const rec of Object.values(blocks)) {
     const b = unwrap(rec);
@@ -336,19 +334,23 @@ async function sync() {
     }
   }
 
-  // 1. Extract email & closing info from root page
+  // 1. Extract email safely (prioritize explicit mailto: links over free-text regex)
   let email = "lutvi.abd88@gmail.com";
+  let foundMailto = false;
   for (const rec of Object.values(blocks)) {
     const b = unwrap(rec);
     if (!b?.properties?.title) continue;
     for (const l of extractLinks(b.properties.title)) {
       if (l.url.startsWith("mailto:")) {
         email = l.url.replace(/^mailto:/i, "").trim();
+        foundMailto = true;
       }
     }
-    const plain = richTextToPlain(b.properties.title);
-    const m = plain.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
-    if (m) email = m[0];
+    if (!foundMailto) {
+      const plain = richTextToPlain(b.properties.title);
+      const m = plain.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+      if (m && /lutvi/i.test(m[0])) email = m[0];
+    }
   }
 
   // 2. Read me & Visit me toggles
@@ -406,7 +408,7 @@ async function sync() {
   await pullProjectDb("excel", KNOWN_COLLECTIONS.excel.blockId);
   await pullProjectDb("sql", KNOWN_COLLECTIONS.sql.blockId);
 
-  // 4. Standalone Study Case Decks (sub-pages under "Study Case - Deck Presentation Work")
+  // 4. Standalone Study Case Decks
   const deckBlocks = findBlocksUnderHeading(rootContent, blocks, /study case.*deck/i);
   for (const b of deckBlocks) {
     if (b.type !== "page" || seenIds.has(b.id)) continue;
@@ -428,7 +430,7 @@ async function sync() {
     });
   }
 
-  // 5. Skills & Tools (filter by Tag: "Skill" -> core, "Tools" -> tools)
+  // 5. Skills & Tools
   const skillsInfo = cvMap.get(KNOWN_COLLECTIONS.skills.blockId);
   const coreSkills = [];
   const toolsTech = [];
@@ -542,25 +544,41 @@ async function sync() {
 
   await fs.mkdir(path.dirname(OUTPUT_PATH), { recursive: true });
 
-  // Avoid timestamp-only commits in GitHub Actions if Notion content hasn't changed
+  // Read existing portfolio.json for fail-safe threshold and diff checks
+  let existing = null;
+  try {
+    const existingRaw = await fs.readFile(OUTPUT_PATH, "utf-8");
+    existing = JSON.parse(existingRaw);
+  } catch {
+    existing = null;
+  }
+
+  const forceWrite = process.env.FORCE_WRITE === "1";
+  const prevProjectCount = existing?.projects?.length || 0;
+
+  // Fail-safe guard: abort if Notion returned empty/severely truncated project data
+  if (!forceWrite) {
+    if (projects.length < MIN_EXPECTED_PROJECTS) {
+      throw new Error(
+        `[fail-safe] Aborting write: fetched only ${projects.length} projects (minimum expected: ${MIN_EXPECTED_PROJECTS}). Notion schema may have changed.`
+      );
+    }
+    if (prevProjectCount > 0 && projects.length < Math.floor(prevProjectCount * 0.5)) {
+      throw new Error(
+        `[fail-safe] Aborting write: project count dropped sharply from ${prevProjectCount} to ${projects.length}. Set FORCE_WRITE=1 to override.`
+      );
+    }
+  }
+
   const stripTimestamp = (obj) => {
     const clone = JSON.parse(JSON.stringify(obj));
     if (clone?.meta) delete clone.meta.lastSyncedAt;
     return JSON.stringify(clone);
   };
 
-  let changed = true;
-  try {
-    const existingRaw = await fs.readFile(OUTPUT_PATH, "utf-8");
-    const existing = JSON.parse(existingRaw);
-    if (stripTimestamp(existing) === stripTimestamp(payload)) {
-      changed = false;
-    }
-  } catch {
-    changed = true;
-  }
+  const changed = !existing || stripTimestamp(existing) !== stripTimestamp(payload);
 
-  if (changed || process.env.FORCE_WRITE === "1") {
+  if (changed || forceWrite) {
     await fs.writeFile(OUTPUT_PATH, `${JSON.stringify(payload, null, 2)}\n`, "utf-8");
     console.log("[sync-notion] Updated data/portfolio.json with fresh Notion content.");
   } else {

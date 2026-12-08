@@ -2,11 +2,14 @@ name: Sync Portfolio from Notion
 
 on:
   schedule:
-    # Auto-sync every 30 minutes
-    - cron: "*/30 * * * *"
-  workflow_dispatch: {}
-  repository_dispatch:
-    types: [notion-updated]
+    # Auto-sync sekali sehari (00:00 UTC / 07:00 WIB) agar aman dari rate limit Notion
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      force_write:
+        description: "Paksa timpa portfolio.json meski jumlah proyek turun (true/false)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -28,6 +31,8 @@ jobs:
           node-version: "22"
 
       - name: Fetch latest Notion portfolio data
+        env:
+          FORCE_WRITE: ${{ github.event.inputs.force_write == 'true' && '1' || '0' }}
         run: node scripts/sync-notion.mjs
 
       - name: Commit & push if Notion changed
