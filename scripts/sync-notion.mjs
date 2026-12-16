@@ -454,16 +454,39 @@ async function sync() {
     }
   }
 
-  // 6. Certifications & Achievements
+  // 6. Certifications & Achievements (including nested subpages like R Programming)
   const certsInfo = cvMap.get(KNOWN_COLLECTIONS.certifications.blockId);
   const certifications = [];
   if (certsInfo && certsInfo.views.length) {
     const rows = await queryCollectionRows(certsInfo.collectionId, certsInfo.views[0].id, spaceId);
     for (const row of rows) {
+      let summary = "";
+      const subpages = [];
+      try {
+        const { blocks: cBlocks } = await loadPageChunks(row.id, 1);
+        const cRoot = unwrap(cBlocks[row.id]);
+        const cTexts = [];
+        for (const cid of (cRoot?.content || []).slice(0, 12)) {
+          const cb = unwrap(cBlocks[cid]);
+          if (!cb) continue;
+          const txt = richTextToPlain(cb.properties?.title);
+          if (cb.type === "page" && txt) {
+            subpages.push({ title: txt, url: notionPageUrl(cb.id, txt) });
+          } else if (txt && ["text", "callout", "quote"].includes(cb.type)) {
+            cTexts.push(txt);
+          }
+        }
+        const combined = cTexts.join(" ").replace(/\s+/g, " ").trim();
+        summary = combined.length > 220 ? `${combined.slice(0, 217).trim()}…` : combined;
+      } catch {
+        /* ignore transient subpage lookup errors */
+      }
       certifications.push({
         id: row.id,
         title: row.title,
         issued: row.properties.Issued || "",
+        summary,
+        subpages,
         url: row.url
       });
     }
@@ -497,9 +520,21 @@ async function sync() {
   const services = extractServices(blocks);
 
   // 10. Assemble final portfolio.json
+  const heroTextBlock = rootContent
+    .map((id) => unwrap(blocks[id]))
+    .find((b) => b?.type === "text" && richTextToPlain(b.properties?.title).length > 120);
+
+  const heroOverview = heroTextBlock ? richTextToPlain(heroTextBlock.properties?.title) : "";
   const bioParagraph =
-    readme.texts.find((t) => /lutvi abdullah/i.test(t)) ||
-    "I’m Lutvi Abdullah (Upi). I work in strategic partnerships and sustainability with government, nonprofit, and private-sector partners—combining MERL program management, behavioral analysis, forecasting, and BI dashboards.";
+    readme.texts.filter((t) => t.length > 40).join("\n\n") ||
+    heroOverview ||
+    "Health & Sustainability Data Scientist specializing in predictive analytics, decision intelligence, and behavioral systems—bridging biomedical sciences, public health, policy, and the circular economy.";
+
+  const cleanedSocialLinks = visitMe.links.map((item) => {
+    if (/orcid\.org/i.test(item.url)) return { label: "ORCID", url: item.url };
+    if (/^https?:\/\/beacons\.ai\//i.test(item.url)) return { label: "Digital Health Portfolio (Beacons)", url: item.url };
+    return item;
+  });
 
   const payload = {
     meta: {
@@ -522,13 +557,15 @@ async function sync() {
       nickname: "Upi",
       location: "Jakarta, Indonesia",
       email,
+      heroOverview,
       bio: bioParagraph,
       notionUrl: NOTION_SOURCE_URL,
       linkedinUrl: "https://www.linkedin.com/in/lutviabdullah/",
       githubUrl: "https://github.com/lutviabdullah",
       tableauUrl: "https://public.tableau.com/app/profile/lutvi.abdullah/vizzes",
       instagramUrl: "https://www.instagram.com/lutviabd/",
-      socialLinks: visitMe.links
+      orcidUrl: "https://orcid.org/0000-0001-7950-6167",
+      socialLinks: cleanedSocialLinks
     },
     projects,
     skills: {

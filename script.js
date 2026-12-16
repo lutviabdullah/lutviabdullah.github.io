@@ -308,19 +308,19 @@
       "nav.journey": "Experience",
       "nav.stack": "Tech stack",
       "nav.contact": "Contact",
-      "hero.eyebrow": "SOCIAL DECISION · DATA ANALYTICS · ESG & POLICY · JAKARTA",
+      "hero.eyebrow": "HEALTH & SUSTAINABILITY DATA SCIENTIST · DECISION INTELLIGENCE · ESG & POLICY",
       "hero.h1": "hi, i’m upi.",
-      "hero.statement": "I turn messy data into clear decisions across business, public policy, health, and the circular economy.",
-      "hero.intro": "I’m Lutvi Abdullah (Upi). I work in strategic partnerships and sustainability with government, nonprofit, and private-sector partners—combining program evaluation, behavioral analysis, forecasting, and BI dashboards. Trained in Information Systems at Universitas Cakrawala and Climate, Tech & Policy at Singapore Management University.",
+      "hero.statement": "I bridge biomedical sciences, public health, policy, and the circular economy with predictive analytics and decision intelligence.",
+      "hero.intro": "I’m Lutvi Abdullah (Upi)—progressing from Data & Business Intelligence Analyst to Health & Sustainability Data Scientist specializing in predictive analytics, decision intelligence, and behavioral systems. Trained in Information Systems at Cakrawala University and Climate & Policy Technology at Singapore Management University.",
       "hero.ctaPrimary": "View my work",
       "hero.ctaSecondary": "Notion portfolio",
-      "hero.availability": "Based in Jakarta, Indonesia · Open to data analytics, policy & ESG collaborations",
+      "hero.availability": "Based in Jakarta, Indonesia · Open to Health & Sustainability Data Science, Policy & ESG collaborations",
       "aside.label": "Impact at a glance",
-      "aside.summary": "Reported partnership, environmental, and analytics outcomes spanning cross-sector programs in urban and rural settings.",
+      "aside.summary": "Quantified health, enterprise wellness, environmental, and predictive analytics outcomes across rural and urban settings.",
       "aside.kpi1": "Stakeholders engaged",
       "aside.kpi2": "Org. waste reduced",
       "aside.kpi3": "Analytics & ML studies",
-      "aside.footnote": "Plus 500+ households reached in Greater Jakarta and 200 kg organic fertilizer produced.",
+      "aside.footnote": "91% engagement & 93% satisfaction across an IDR 1.5B wellness portfolio (600+ participants), 88% malnutrition remediation via MERL, and 500+ households mobilized in Greater Jakarta.",
       "acc.eyebrow": "Selected outcomes",
       "acc.h2": "measurable decisions, not just dashboards.",
       "acc.lead": "Quantified results from sustainability programs, data governance implementations, and predictive modeling studies.",
@@ -365,19 +365,19 @@
       "nav.journey": "Pengalaman",
       "nav.stack": "Keahlian",
       "nav.contact": "Kontak",
-      "hero.eyebrow": "KEPUTUSAN SOSIAL · ANALITIK DATA · ESG & KEBIJAKAN · JAKARTA",
+      "hero.eyebrow": "HEALTH & SUSTAINABILITY DATA SCIENTIST · DECISION INTELLIGENCE · ESG & KEBIJAKAN",
       "hero.h1": "halo, saya upi.",
-      "hero.statement": "Saya mengubah data kompleks menjadi rekomendasi keputusan di bisnis, kebijakan publik, kesehatan, dan ekonomi sirkular.",
-      "hero.intro": "Saya Lutvi Abdullah (Upi). Saya berkarya di kemitraan strategis dan keberlanjutan bersama pemerintah, organisasi nirlaba, dan sektor swasta—memadukan evaluasi program, analisis perilaku, peramalan, dan dasbor BI. Latar belakang Sistem Informasi di Universitas Cakrawala dan Climate, Tech & Policy di Singapore Management University.",
+      "hero.statement": "Saya menjembatani ilmu biomedis, kesehatan masyarakat, kebijakan publik, dan ekonomi sirkular melalui analitik prediktif dan decision intelligence.",
+      "hero.intro": "Saya Lutvi Abdullah (Upi)—berkembang dari Data & Business Intelligence Analyst menjadi Health & Sustainability Data Scientist yang berfokus pada analitik prediktif, decision intelligence, dan sistem perilaku. Berlatar belakang Sistem Informasi di Cakrawala University serta Climate & Policy Technology di Singapore Management University.",
       "hero.ctaPrimary": "Lihat karya saya",
       "hero.ctaSecondary": "Portofolio Notion",
-      "hero.availability": "Berbasis di Jakarta, Indonesia · Terbuka untuk kolaborasi analitik data, kebijakan & ESG",
+      "hero.availability": "Berbasis di Jakarta, Indonesia · Terbuka untuk kolaborasi Health & Sustainability Data Science, Kebijakan & ESG",
       "aside.label": "Ringkasan dampak",
-      "aside.summary": "Hasil kemitraan, lingkungan, dan analitik yang tercatat di berbagai program lintas sektor perkotaan dan pedesaan.",
+      "aside.summary": "Hasil terukur di bidang kesehatan, program wellness korporat, lingkungan, dan pemodelan prediktif di area perkotaan maupun pedesaan.",
       "aside.kpi1": "Pemangku kepentingan",
       "aside.kpi2": "Penurunan sampah org.",
       "aside.kpi3": "Studi analitik & ML",
-      "aside.footnote": "Ditambah 500+ rumah tangga di Jabodetabek dan 200 kg pupuk organik yang dihasilkan.",
+      "aside.footnote": "91% keterlibatan & 93% kepuasan pada portofolio wellness Rp1,5 miliar (600+ peserta), 88% remediasi malnutrisi berbasis MERL, serta 500+ rumah tangga di Jabodetabek.",
       "acc.eyebrow": "Capaian utama",
       "acc.h2": "keputusan terukur, bukan sekadar dasbor.",
       "acc.lead": "Hasil terkuantifikasi dari program keberlanjutan, tata kelola data, serta studi pemodelan prediktif.",
@@ -736,18 +736,28 @@
         .join("");
     }
 
-    // 4. Certifications sync
+    // 4. Certifications sync (including issued dates, summaries & nested subpages like R Programming)
     const certsEl = document.getElementById("certifications-list");
     if (certsEl && Array.isArray(data.certifications) && data.certifications.length) {
       certsEl.innerHTML = data.certifications
         .map((c, i) => {
           const badge = c.issued || `Cert ${String(i + 1).padStart(2, "0")}`;
+          const subLinks = Array.isArray(c.subpages) && c.subpages.length
+            ? c.subpages
+                .map(
+                  (sp) =>
+                    ` · <a class="text-link" href="${escHtml(sp.url)}" target="_blank" rel="noopener noreferrer">${escHtml(sp.title)} ↗</a>`
+                )
+                .join("")
+            : "";
+          const descHtml = c.summary ? `<p style="margin-bottom:0.35rem;">${escHtml(c.summary)}</p>` : "";
           return `
             <div class="recognition-cell">
               <span class="recognition-year">${escHtml(badge)}</span>
               <div>
                 <h3>${escHtml(c.title)}</h3>
-                <p><a class="text-link" href="${escHtml(c.url)}" target="_blank" rel="noopener noreferrer">View credential in Notion ↗</a></p>
+                ${descHtml}
+                <p><a class="text-link" href="${escHtml(c.url)}" target="_blank" rel="noopener noreferrer">View credential in Notion ↗</a>${subLinks}</p>
               </div>
             </div>`;
         })

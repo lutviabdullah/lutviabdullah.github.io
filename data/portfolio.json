@@ -3,12 +3,12 @@
     "sourceUrl": "https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc",
     "pageId": "c0369d3a-6f44-82e3-bf98-815a30e076fc",
     "spaceId": "abf4a724-99b9-4b05-aae7-decd9126e5ba",
-    "lastSyncedAt": "2026-12-08T08:46:13.930Z",
+    "lastSyncedAt": "2026-12-16T07:26:45.394Z",
     "counts": {
       "projects": 25,
       "coreSkills": 10,
       "tools": 8,
-      "certifications": 7,
+      "certifications": 8,
       "services": 3,
       "sampleWork": 4,
       "learningResources": 4
@@ -19,12 +19,14 @@
     "nickname": "Upi",
     "location": "Jakarta, Indonesia",
     "email": "lutvi.abd88@gmail.com",
-    "bio": "Hi! i’m Lutvi Abdullah, you can call me upi! i’m a strategic partnership and sustainability professional leveraging a 450+ stakeholder network across government, nonprofit, and corporate sectors. Combines expertise in MERL program management, policy frameworks, and human factors to translate complex data into actionable policy briefs and high-impact sustainability solutions. \n\nRecognized for delivering measurable environmental impact, including achieving a 45% reduction in organizational waste and spearheading community initiatives across Jabodetabek that mobilized 500+ households to produce 200 kg of organic fertilizer.\n\n📍 Location: Jakarta, Indonesia",
+    "heroOverview": "an Strategic partnership and sustainability professional leveraging a 450+ stakeholder network across government, nonprofit, and corporate sectors. Combines expertise in MERL program management, policy frameworks, and human factors to translate complex data into actionable policy briefs and high-impact sustainability solutions. .",
+    "bio": "I am a multidisciplinary Data and Business Intelligence Analyst transitioning into a Health & Sustainability Data Scientist specializing in predictive analytics, decision intelligence, and behavioral systems. With over four years of experience bridging biomedical sciences, behavioral science, and environmental systems with rigorous data engineering and statistical modeling, this portfolio showcases how end-to-end analytical pipelines built with Python, SQL, R, Microsoft Excel, Tableau/Power BI, and DAMA-DMBOK data governance standards—translate clinical, nutritional, operational, and user engagement datasets into actionable product insights, MERL performance dashboards, and scalable interventions across rural and urban settings. Across applied health and sustainability initiatives, my work has driven 91% engagement and 93% satisfaction across an IDR 1.5 billion enterprise wellness portfolio (600+ participants), achieved an 87% physical health behavior-change success rate, reached 97% national feedback participation in a digital health rollout, supported 88% malnutrition remediation through community MERL systems, cut organizational waste by 45%, and mobilized 500+ households across Jabodetabek to produce 200 kg of organic fertilizer.",
     "notionUrl": "https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc",
     "linkedinUrl": "https://www.linkedin.com/in/lutviabdullah/",
     "githubUrl": "https://github.com/lutviabdullah",
     "tableauUrl": "https://public.tableau.com/app/profile/lutvi.abdullah/vizzes",
     "instagramUrl": "https://www.instagram.com/lutviabd/",
+    "orcidUrl": "https://orcid.org/0000-0001-7950-6167",
     "socialLinks": [
       {
         "label": "Tableau Viz",
@@ -73,6 +75,14 @@
       {
         "label": "Wellness Corporate Public Health",
         "url": "https://linktr.ee/lutviabdullah"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0001-7950-6167"
+      },
+      {
+        "label": "Digital Health Portfolio (Beacons)",
+        "url": "https://beacons.ai/lutviabdullah"
       }
     ]
   },
@@ -652,43 +662,70 @@
       "id": "3f569d3a-6f44-8027-8cb4-c882eb6a4d77",
       "title": "Certification Behavioral Science & Decision Policy",
       "issued": "",
+      "summary": "",
+      "subpages": [],
       "url": "https://trail-syringa-042.notion.site/Certification-Behavioral-Science-Decision-Policy-3f569d3a6f4480278cb4c882eb6a4d77"
     },
     {
       "id": "3f569d3a-6f44-80b0-9841-e32e5ad1c733",
       "title": "Certification in ESG Reporting",
       "issued": "",
+      "summary": "",
+      "subpages": [],
       "url": "https://trail-syringa-042.notion.site/Certification-in-ESG-Reporting-3f569d3a6f4480b09841e32e5ad1c733"
     },
     {
       "id": "3f569d3a-6f44-8091-aba7-c911f4da1457",
       "title": "Food System & Nutrition Policy",
       "issued": "",
+      "summary": "",
+      "subpages": [],
       "url": "https://trail-syringa-042.notion.site/Food-System-Nutrition-Policy-3f569d3a6f448091aba7c911f4da1457"
     },
     {
       "id": "3f569d3a-6f44-804f-b9c6-f7dc0fee1736",
       "title": "Certification in Business Intelligence Analyst",
       "issued": "",
+      "summary": "",
+      "subpages": [],
       "url": "https://trail-syringa-042.notion.site/Certification-in-Business-Intelligence-Analyst-3f569d3a6f44804fb9c6f7dc0fee1736"
     },
     {
       "id": "3f569d3a-6f44-8067-b108-c9739daa57d3",
       "title": "Certification Artificial Intelligence Analytics",
       "issued": "",
+      "summary": "",
+      "subpages": [],
       "url": "https://trail-syringa-042.notion.site/Certification-Artificial-Intelligence-Analytics-3f569d3a6f448067b108c9739daa57d3"
     },
     {
       "id": "3f569d3a-6f44-80ea-ae19-f8c816a784e1",
       "title": "Certification Data Science & Business Analytics",
       "issued": "",
+      "summary": "",
+      "subpages": [],
       "url": "https://trail-syringa-042.notion.site/Certification-Data-Science-Business-Analytics-3f569d3a6f4480eaae19f8c816a784e1"
     },
     {
       "id": "3fd69d3a-6f44-802b-9bdc-db44c1954561",
       "title": "Writing Opinion",
       "issued": "",
+      "summary": "Earning a Writing Opinion Certification from Columbia University has trained me to be a STEM storyteller. I love bridging complex data with narrative, translating technical procedures, advanced analyses, and data-driv…",
+      "subpages": [],
       "url": "https://trail-syringa-042.notion.site/Writing-Opinion-3fd69d3a6f44802b9bdcdb44c1954561"
+    },
+    {
+      "id": "43869d3a-6f44-80df-bf01-d234176ccd51",
+      "title": "Health & Sustainability ML-Data Scientist with Predictive and Decision Intelligence (Data Scientist Track)",
+      "issued": "2026-12-16",
+      "summary": "",
+      "subpages": [
+        {
+          "title": "R Programming",
+          "url": "https://trail-syringa-042.notion.site/R-Programming-43869d3a6f44801aa598e008ba1a5247"
+        }
+      ],
+      "url": "https://trail-syringa-042.notion.site/Health-Sustainability-ML-Data-Scientist-with-Predictive-and-Decision-Intelligence-Data-Scientist-Track-43869d3a6f4480dfbf01d234176ccd51"
     }
   ],
   "services": [
