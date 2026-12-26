@@ -3,15 +3,15 @@
     "sourceUrl": "https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc",
     "pageId": "c0369d3a-6f44-82e3-bf98-815a30e076fc",
     "spaceId": "abf4a724-99b9-4b05-aae7-decd9126e5ba",
-    "lastSyncedAt": "2026-12-16T07:26:45.394Z",
+    "lastSyncedAt": "2026-12-26T04:55:37.621Z",
     "counts": {
       "projects": 25,
       "coreSkills": 10,
       "tools": 8,
-      "certifications": 8,
+      "certifications": 7,
       "services": 3,
       "sampleWork": 4,
-      "learningResources": 4
+      "learningResources": 0
     }
   },
   "profile": {
@@ -659,14 +659,6 @@
   },
   "certifications": [
     {
-      "id": "3f569d3a-6f44-8027-8cb4-c882eb6a4d77",
-      "title": "Certification Behavioral Science & Decision Policy",
-      "issued": "",
-      "summary": "",
-      "subpages": [],
-      "url": "https://trail-syringa-042.notion.site/Certification-Behavioral-Science-Decision-Policy-3f569d3a6f4480278cb4c882eb6a4d77"
-    },
-    {
       "id": "3f569d3a-6f44-80b0-9841-e32e5ad1c733",
       "title": "Certification in ESG Reporting",
       "issued": "",
@@ -679,7 +671,12 @@
       "title": "Food System & Nutrition Policy",
       "issued": "",
       "summary": "",
-      "subpages": [],
+      "subpages": [
+        {
+          "title": "Certification Behavioral Science & Decision Policy",
+          "url": "https://trail-syringa-042.notion.site/Certification-Behavioral-Science-Decision-Policy-3f569d3a6f4480278cb4c882eb6a4d77"
+        }
+      ],
       "url": "https://trail-syringa-042.notion.site/Food-System-Nutrition-Policy-3f569d3a6f448091aba7c911f4da1457"
     },
     {
@@ -782,27 +779,6 @@
       "url": "https://drive.google.com/file/d/1KSEtdVxZEE4Qqdxe_v3KsGB2zY6RO7D8/view"
     }
   ],
-  "learningResources": [
-    {
-      "topic": "Basic Mathematics",
-      "label": "Learn Basic Math!",
-      "url": "https://www.youtube.com/watch?v=ztsV9O3H6Gc&list=PL_dmWfW-ojWniVBZXlvKm5UUJf4jMqQvx"
-    },
-    {
-      "topic": "Basic Excel",
-      "label": "Exploratory Basic Excel!",
-      "url": "https://www.youtube.com/watch?v=UPnlqzNWKrw&list=PLlKpQrBME6xLDnoK7OovAVVsGNV55MS3K"
-    },
-    {
-      "topic": "Basic SQL",
-      "label": "Deep Dive SQL",
-      "url": "https://www.youtube.com/watch?v=xYBclb-sYQ4"
-    },
-    {
-      "topic": "Advanced Python for Data Analytics",
-      "label": "Python for Data Analytics",
-      "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI"
-    }
-  ],
+  "learningResources": [],
   "notionExperienceNotes": []
 }
