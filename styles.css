@@ -5,24 +5,49 @@
    ========================================================================== */
 
 :root {
-  /* Light Theme Tokens */
-  --bg: #f8f4fa;
+  /* Pastel Light Theme Tokens (inspired by E-Commerce Sales Funnel pastel palette) */
+  --bg: #fff6fa;
   --surface: #ffffff;
-  --surface-raised: #f1eaf5;
-  --surface-strong: #e9deef;
-  --text: #302438;
-  --text-soft: #62536d;
-  --text-faint: #81728b;
-  --accent: #70508e;
-  --accent-strong: #55346f;
-  --accent-soft: #d8c3e6;
-  --line: #dbcee4;
-  --line-strong: #c7b5d2;
-  --success: #28764f;
+  --surface-raised: #ffeef5;
+  --surface-strong: #fce3ee;
+  --tint-lavender: #f4ecfe;
+  --tint-sky: #ebf4ff;
+  --tint-mint: #e8f8f0;
+  --tint-butter: #fff7e2;
+  --text: #3d2f45;
+  --text-soft: #5c4d66;
+  --text-faint: #6c5c75;
+  --accent: #b53c57;
+  --accent-strong: #912c43;
+  --accent-soft: #f8c6d8;
+  --line: #ecd4df;
+  --line-strong: #a37b8d;
+  --success: #1c7058;
   --button-text: #fffafc;
-  --header-bg: rgba(248, 244, 250, 0.9);
-  --shadow: 0 18px 50px rgba(57, 35, 70, 0.08);
-  --modal-backdrop: rgba(33, 29, 43, 0.56);
+  --header-bg: rgba(255, 232, 242, 0.92);
+  --shadow: 0 14px 36px rgba(105, 58, 82, 0.08);
+  --modal-backdrop: rgba(45, 32, 48, 0.52);
+
+  /* Theme-aware Pastel Data-Viz Tokens (used by inline SVGs) */
+  --viz-bg: #fffafd;
+  --viz-card: #ffffff;
+  --viz-panel: #fff0f6;
+  --viz-track: #f6e4ec;
+  --viz-grid: #edd8e2;
+  --viz-rose: #ffaacb;
+  --viz-rose-strong: #e05f68;
+  --viz-rose-text: #a6354f;
+  --viz-lavender: #ddbff6;
+  --viz-lavender-text: #63438c;
+  --viz-sky: #add7fe;
+  --viz-sky-soft: #ebf3ff;
+  --viz-sky-text: #255b8f;
+  --viz-mint: #a8f0cf;
+  --viz-mint-line: #2d9678;
+  --viz-mint-text: #1c7058;
+  --viz-butter: #ffe39e;
+  --viz-butter-text: #7a5612;
+  --viz-on-accent: #fffafc;
 
   /* Typography */
   --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
@@ -39,23 +64,48 @@
 }
 
 html[data-theme="dark"] {
-  --bg: #211d2b;
-  --surface: #2b2536;
-  --surface-raised: #342c41;
-  --surface-strong: #3b3248;
-  --text: #f7f1fa;
-  --text-soft: #c7b9d2;
-  --text-faint: #a99bb5;
-  --accent: #bea2da;
-  --accent-strong: #d4bdec;
-  --accent-soft: #4e405e;
-  --line: #483d55;
-  --line-strong: #62536f;
-  --success: #87c4a7;
-  --button-text: #211d2b;
-  --header-bg: rgba(33, 29, 43, 0.9);
-  --shadow: 0 18px 50px rgba(8, 5, 12, 0.2);
-  --modal-backdrop: rgba(14, 11, 20, 0.76);
+  --bg: #1b171c;
+  --surface: #241f26;
+  --surface-raised: #2d2630;
+  --surface-strong: #372f3b;
+  --tint-lavender: #2a2233;
+  --tint-sky: #1e2835;
+  --tint-mint: #1c2c27;
+  --tint-butter: #2f281d;
+  --text: #faf2f5;
+  --text-soft: #d4c5cc;
+  --text-faint: #b5a4ad;
+  --accent: #f49cb2;
+  --accent-strong: #fbb9c9;
+  --accent-soft: #543744;
+  --line: #433747;
+  --line-strong: #8a7581;
+  --success: #85dfc0;
+  --button-text: #1f171b;
+  --header-bg: rgba(27, 23, 28, 0.92);
+  --shadow: 0 18px 46px rgba(8, 5, 10, 0.34);
+  --modal-backdrop: rgba(14, 10, 15, 0.78);
+
+  /* Theme-aware Pastel Data-Viz Tokens (Dark Mode) */
+  --viz-bg: #211c23;
+  --viz-card: #2a232d;
+  --viz-panel: #322936;
+  --viz-track: #3b3140;
+  --viz-grid: #493d4f;
+  --viz-rose: #f29ab6;
+  --viz-rose-strong: #f07d87;
+  --viz-rose-text: #f8a9bc;
+  --viz-lavender: #c9aef4;
+  --viz-lavender-text: #d7bef8;
+  --viz-sky: #95ccfd;
+  --viz-sky-soft: #253345;
+  --viz-sky-text: #a6d4ff;
+  --viz-mint: #7fdfbc;
+  --viz-mint-line: #7fdfbc;
+  --viz-mint-text: #85dfc0;
+  --viz-butter: #f6d384;
+  --viz-butter-text: #f6d384;
+  --viz-on-accent: #1f171b;
 }
 
 /* ---------- Base Reset ---------- */
@@ -98,10 +148,20 @@ a {
   text-decoration: none;
 }
 
+a[href],
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
 button {
   font: inherit;
   color: inherit;
-  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
 }
 
 :focus-visible {
@@ -256,6 +316,11 @@ button {
   transform: translateY(-1px);
 }
 
+.theme-toggle:active,
+.lang-toggle:active {
+  transform: translateY(0);
+}
+
 /* ---------- Buttons & Inline Links ---------- */
 .button-row {
   display: flex;
@@ -280,6 +345,10 @@ button {
 
 .button:hover {
   transform: translateY(-1px);
+}
+
+.button:active {
+  transform: translateY(0);
 }
 
 .button-primary {
@@ -375,11 +444,15 @@ button {
   align-items: center;
   padding: 0.34rem 0.78rem;
   border-radius: 999px;
-  border: 1px solid var(--line-strong);
-  background: var(--surface);
+  border: 1px solid var(--line);
+  background: var(--surface-raised);
   font-family: var(--mono);
   font-size: 0.72rem;
   color: var(--text-soft);
+}
+
+.pill:nth-child(2) {
+  background: var(--tint-sky);
 }
 
 .hero-links {
@@ -491,9 +564,20 @@ button {
   gap: 0.85rem;
 }
 
-.achievement-card:nth-child(2),
-.achievement-card:nth-child(5) {
+.achievement-card:nth-child(2) {
   background: var(--surface-raised);
+}
+
+.achievement-card:nth-child(3) {
+  background: var(--tint-sky);
+}
+
+.achievement-card:nth-child(5) {
+  background: var(--tint-mint);
+}
+
+.achievement-card:nth-child(6) {
+  background: var(--tint-lavender);
 }
 
 .achievement-value {
@@ -569,7 +653,7 @@ button {
   width: 100%;
   border-radius: var(--radius-sm);
   border: 1px solid var(--line);
-  background: #fbf9fc;
+  background: var(--viz-bg);
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -721,6 +805,10 @@ button {
   color: var(--text);
 }
 
+.filter-btn:active {
+  transform: scale(0.98);
+}
+
 .filter-btn.is-active {
   background: var(--accent);
   border-color: var(--accent);
@@ -818,6 +906,18 @@ button {
   justify-content: space-between;
   align-items: center;
   gap: 0.85rem;
+}
+
+.docs-strip + .docs-strip {
+  margin-top: 0.75rem;
+}
+
+.docs-strip--sky {
+  background: var(--tint-sky);
+}
+
+.docs-strip--lavender {
+  background: var(--tint-lavender);
 }
 
 .docs-strip-label {
@@ -1222,6 +1322,10 @@ button {
   background: var(--surface-raised);
 }
 
+.service-card:nth-child(3) {
+  background: var(--tint-sky);
+}
+
 .service-num {
   margin: 0 0 0.45rem;
   font-family: var(--serif);
@@ -1393,5 +1497,28 @@ button {
 
   .metric-pair {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .theme-toggle,
+  .lang-toggle,
+  .filter-btn,
+  .modal-close {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

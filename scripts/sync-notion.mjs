@@ -219,7 +219,10 @@ const CURATED_METRICS = {
   "3f469d3a-6f44-8078-9f3c-f4ebbd30031f": { metric: "3k–4k units/reg", tools: ["Excel", "Tableau"], desc: "Regional revenue, order value, and volume benchmark (tablets, laptops, printers led; Store D topped Central)." },
   "3f469d3a-6f44-8014-bab9-d31fbae6a899": { metric: "22 days mode", tools: ["Excel", "Tableau"], desc: "Tracks workload, project success, duration (22, 27, 35 days), and open tasks across Marketing, Training & Support." },
   "3f569d3a-6f44-80cf-8f46-e0c296cccdd9": { metric: "5.05M units", tools: ["Excel", "Tableau"], desc: "Global consumer goods revenue (>1.32B), profit (391.2M), and AOV spikes (2010–2017) led by Sub-Saharan Africa & Europe." },
-  "3f569d3a-6f44-8038-a540-da820cdd711c": { metric: "10 months", tools: ["SQL", "Databricks"], desc: "SQL time-series aggregation and menu ranking over canteen POS records for inventory and financial planning.", extraUrl: { label: "Databricks", url: "https://dbc-9705a9bc-09e5.cloud.databricks.com/editor/queries/1586581741834038?o=7474655614162737" } }
+  "3f569d3a-6f44-8038-a540-da820cdd711c": { metric: "10 months", tools: ["SQL", "Databricks"], desc: "SQL time-series aggregation and menu ranking over canteen POS records for inventory and financial planning.", extraUrl: { label: "Databricks", url: "https://dbc-9705a9bc-09e5.cloud.databricks.com/editor/queries/1586581741834038?o=7474655614162737" } },
+  "44169d3a-6f44-80b0-bfcc-e9faf36922ef": { metric: "16.52% conv.", tools: ["PostgreSQL", "Looker Studio", "Google Sheets"], desc: "End-to-end funnel analysis of 5,000 visitors ($87,975 revenue, 826 orders, $106.51 AOV, 13.47 min journey) across email, paid_ads, organic, and social channels.", extraLinks: [{ label: "Looker Studio", url: "https://lookerstudio.google.com/reporting/15f93cb3-831e-4421-878b-ae1414df0bf8/page/HZ6FG" }, { label: "GitHub SQL", url: "https://github.com/lutviabdullah/SQL" }] },
+  "44169d3a-6f44-80e6-bfff-f668f640e2aa": { metric: "25 subj. LMM", tools: ["R", "LMM", "Predictive Coding"], desc: "Reproducible auditory oddball Mismatch Negativity (MMN) R pipeline (run_all.R) fitting Linear Mixed-Effects Models linking surprisal to ERP amplitude.", extraLinks: [{ label: "GitHub", url: "https://github.com/lutviabdullah/cognitive-neuroscience" }] },
+  "44169d3a-6f44-8056-93c0-d1a49dcc9978": { metric: "0.898 AUC", tools: ["R", "lme4", "OASIS MRI"], desc: "Leakage-free dual-cohort dementia prediction across 608 OASIS MRI scans; subject-grouped CV fixed +0.075 RF inflation and lme4 tracked 2x faster nWBV atrophy.", extraLinks: [{ label: "GitHub", url: "https://github.com/lutviabdullah/neuroscience-machine-learning" }] }
 };
 
 /* ---------- Section Extractors ---------- */
@@ -372,7 +375,11 @@ async function sync() {
       const curated = CURATED_METRICS[row.id] || null;
       const domain = row.properties.Domain || (Array.isArray(row.properties.Tags) ? row.properties.Tags.join(" · ") : "");
       let desc = curated?.desc || "";
-      let extraLinks = curated?.extraUrl ? [curated.extraUrl] : [];
+      let extraLinks = Array.isArray(curated?.extraLinks)
+        ? [...curated.extraLinks]
+        : curated?.extraUrl
+          ? [curated.extraUrl]
+          : [];
 
       if (!desc) {
         const snippet = await fetchPageSnippet(row.id);
@@ -426,6 +433,42 @@ async function sync() {
       tools: ["PDF Deck", "Jupyter"],
       url: notionPageUrl(b.id, title),
       extraLinks: [],
+      lastEditedTime: b.last_edited_time || null
+    });
+  }
+
+  // 4b. Standalone R Programming Projects
+  const rBlocks = findBlocksUnderHeading(rootContent, blocks, /^r programming/i);
+  for (const b of rBlocks) {
+    if (b.type !== "page" || seenIds.has(b.id)) continue;
+    seenIds.add(b.id);
+    const title = richTextToPlain(b.properties?.title);
+    if (!title) continue;
+    const curated = CURATED_METRICS[b.id] || null;
+    let desc = curated?.desc || "";
+    let extraLinks = Array.isArray(curated?.extraLinks)
+      ? [...curated.extraLinks]
+      : curated?.extraUrl
+        ? [curated.extraUrl]
+        : [];
+    if (!desc) {
+      const snippet = await fetchPageSnippet(b.id);
+      desc = snippet.summary || `Documented R Programming case study for ${title}.`;
+      for (const el of snippet.externalLinks.slice(0, 1)) {
+        extraLinks.push({ label: el.text.slice(0, 24) || "Link", url: el.url });
+      }
+    }
+    projects.push({
+      id: b.id,
+      category: "r",
+      categoryLabel: "R Programming",
+      domain: "Neuroscience & R",
+      metric: curated?.metric || "R Pipeline",
+      title,
+      description: desc,
+      tools: curated?.tools || ["R", "Statistics"],
+      url: notionPageUrl(b.id, title),
+      extraLinks,
       lastEditedTime: b.last_edited_time || null
     });
   }
@@ -516,6 +559,20 @@ async function sync() {
     }
   }
 
+  // 8b. Library : Data Analytics & Game Theory
+  const libraryBlocks = findBlocksUnderHeading(rootContent, blocks, /^library\s*:/i);
+  const libraryResources = [];
+  for (const b of libraryBlocks) {
+    if (b.type !== "page") continue;
+    const title = richTextToPlain(b.properties?.title);
+    if (!title) continue;
+    libraryResources.push({
+      id: b.id,
+      title,
+      url: notionPageUrl(b.id, title)
+    });
+  }
+
   // 9. What I offer (Services)
   const services = extractServices(blocks);
 
@@ -549,7 +606,8 @@ async function sync() {
         certifications: certifications.length,
         services: services.length,
         sampleWork: sampleWork.length,
-        learningResources: learningResources.length
+        learningResources: learningResources.length,
+        libraryResources: libraryResources.length
       }
     },
     profile: {
@@ -576,6 +634,7 @@ async function sync() {
     services,
     sampleWork,
     learningResources,
+    libraryResources,
     notionExperienceNotes: readme.bullets
   };
 

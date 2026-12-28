@@ -4,14 +4,14 @@ Editorial portfolio for **Lutvi Abdullah (Upi)** (`https://lutviabdullah.github.
 
 ## How Full Notion Synchronization Works
 
-Whenever you add, edit, or remove items in Notion — including **Featured Projects**, **AI & Machine Learning**, **Data Visualization / Dashboards**, **Microsoft Excel**, **SQL**, **Study Case Decks**, **Skills & Tools**, **Certifications & Achievements**, **What I Offer**, **Sample Work PDFs**, **Learn Data Analytics**, or your **Email address** — this portfolio updates automatically.
+Whenever you add, edit, or remove items in Notion — including **Featured Projects**, **AI & Machine Learning**, **Data Visualization / Dashboards**, **Microsoft Excel**, **SQL**, **R Programming**, **Study Case Decks**, **Library (Data Analytics & Game Theory)**, **Skills & Tools**, **Certifications & Achievements**, **What I Offer**, **Sample Work PDFs**, **Learn Data Analytics**, or your **Email address** — this portfolio updates automatically.
 
 ### Architecture
 
 ```text
 Notion Public Site (trail-syringa-042.notion.site)
    │
-   ├──► GitHub Actions (.github/workflows/sync-notion.yml)  [Every 30 mins + 1-click Run + Webhook]
+   ├──► GitHub Actions (.github/workflows/sync-notion.yml)  [Daily 00:00 UTC + 1-click Run]
    │        └─► runs: node scripts/sync-notion.mjs (zero npm dependencies, no API token needed)
    │        └─► updates: data/portfolio.json (only commits when Notion actually changes)
    │        └─► GitHub Pages auto-redeploys https://lutviabdullah.github.io/
@@ -22,12 +22,12 @@ Notion Public Site (trail-syringa-042.notion.site)
 
 ## File Structure
 
-- `index.html` — Editorial HTML5 layout (`upi.` dark/light theme, EN/ID toggle, bespoke SVG data visuals, Certifications, Services, Skills Dossiers, Archive, Sync Badge).
-- `styles.css` — Vanilla CSS design system (`#211d2b` / `#bea2da` dark default, `#f8f4fa` / `#70508e` light mode).
-- `script.js` — Theme & language switcher, Case Study modal, Copy Email (`lutvi.abd88@gmail.com`), and live `data/portfolio.json` hydration engine.
+- `index.html` — Editorial HTML5 layout (`upi.` pastel light/dark theme, EN/ID toggle, 12 theme-aware pastel SVG data visuals, Certifications, Services, Skills Dossiers, Archive, Library, Sync Badge).
+- `styles.css` — Vanilla CSS pastel design system inspired by the E-Commerce Sales Funnel dashboard (`#fff6fa` / `#b53c57` pastel light default with sky, mint, lavender, butter accents; `#1b171c` / `#f49cb2` warm pastel dark mode).
+- `script.js` — Theme & language switcher, Case Study modal, Copy Email (`lutvi.abd88@gmail.com`), R Programming filter, and live `data/portfolio.json` hydration engine.
 - `data/portfolio.json` — Structured snapshot generated directly from Notion.
-- `scripts/sync-notion.mjs` — Zero-dependency Node.js 18+ sync script fetching all 7 Notion databases & page sections.
-- `.github/workflows/sync-notion.yml` — Automatic GitHub Actions sync workflow (cron every 30 min + manual trigger + webhook).
+- `scripts/sync-notion.mjs` — Zero-dependency Node.js 18+ sync script fetching all Notion databases, R Programming pages, Library pages, and nested certification subpages.
+- `.github/workflows/sync-notion.yml` — Automatic GitHub Actions sync workflow (daily cron + manual trigger).
 - `cloudflare-worker/notion-sync-worker.js` — Optional free Cloudflare Worker for zero-delay real-time sync.
 
 ## Quick Deploy to `lutviabdullah.github.io` (2 Minutes, Zero API Keys!)

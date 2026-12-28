@@ -3,15 +3,16 @@
     "sourceUrl": "https://trail-syringa-042.notion.site/Portfolio-in-Data-Analytics-c0369d3a6f4482e3bf98815a30e076fc",
     "pageId": "c0369d3a-6f44-82e3-bf98-815a30e076fc",
     "spaceId": "abf4a724-99b9-4b05-aae7-decd9126e5ba",
-    "lastSyncedAt": "2026-12-26T04:55:37.621Z",
+    "lastSyncedAt": "2026-12-28T09:48:14.569Z",
     "counts": {
-      "projects": 25,
+      "projects": 28,
       "coreSkills": 10,
       "tools": 8,
       "certifications": 7,
       "services": 3,
       "sampleWork": 4,
-      "learningResources": 0
+      "learningResources": 0,
+      "libraryResources": 2
     }
   },
   "profile": {
@@ -454,6 +455,32 @@
       "lastEditedTime": 1791634241489
     },
     {
+      "id": "44169d3a-6f44-80b0-bfcc-e9faf36922ef",
+      "category": "sql",
+      "categoryLabel": "SQL",
+      "domain": "SQL · PostgreSQL · Looker Studio · Google Sheets · Funnel Analysis · Data Visualization · Marketing Analytics",
+      "metric": "16.52% conv.",
+      "title": "E-Commerce Sales Funnel",
+      "description": "End-to-end funnel analysis of 5,000 visitors ($87,975 revenue, 826 orders, $106.51 AOV, 13.47 min journey) across email, paid_ads, organic, and social channels.",
+      "tools": [
+        "PostgreSQL",
+        "Looker Studio",
+        "Google Sheets"
+      ],
+      "url": "https://trail-syringa-042.notion.site/E-Commerce-Sales-Funnel-44169d3a6f4480b0bfcce9faf36922ef",
+      "extraLinks": [
+        {
+          "label": "Looker Studio",
+          "url": "https://lookerstudio.google.com/reporting/15f93cb3-831e-4421-878b-ae1414df0bf8/page/HZ6FG"
+        },
+        {
+          "label": "GitHub SQL",
+          "url": "https://github.com/lutviabdullah/SQL"
+        }
+      ],
+      "lastEditedTime": 1798450416075
+    },
+    {
       "id": "3f569d3a-6f44-8038-a540-da820cdd711c",
       "category": "sql",
       "categoryLabel": "SQL",
@@ -505,6 +532,50 @@
       "url": "https://trail-syringa-042.notion.site/Mall-Cakrawala-Analysis-3fa69d3a6f4480a2b24ed75478e58b44",
       "extraLinks": [],
       "lastEditedTime": 1792072441683
+    },
+    {
+      "id": "44169d3a-6f44-80e6-bfff-f668f640e2aa",
+      "category": "r",
+      "categoryLabel": "R Programming",
+      "domain": "Neuroscience & R",
+      "metric": "25 subj. LMM",
+      "title": "Cognitive Science",
+      "description": "Reproducible auditory oddball Mismatch Negativity (MMN) R pipeline (run_all.R) fitting Linear Mixed-Effects Models linking surprisal to ERP amplitude.",
+      "tools": [
+        "R",
+        "LMM",
+        "Predictive Coding"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Cognitive-Science-44169d3a6f4480e6bffff668f640e2aa",
+      "extraLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lutviabdullah/cognitive-neuroscience"
+        }
+      ],
+      "lastEditedTime": 1798287370861
+    },
+    {
+      "id": "44169d3a-6f44-8056-93c0-d1a49dcc9978",
+      "category": "r",
+      "categoryLabel": "R Programming",
+      "domain": "Neuroscience & R",
+      "metric": "0.898 AUC",
+      "title": "Computational Neuroscience",
+      "description": "Leakage-free dual-cohort dementia prediction across 608 OASIS MRI scans; subject-grouped CV fixed +0.075 RF inflation and lme4 tracked 2x faster nWBV atrophy.",
+      "tools": [
+        "R",
+        "lme4",
+        "OASIS MRI"
+      ],
+      "url": "https://trail-syringa-042.notion.site/Computational-Neuroscience-44169d3a6f44805693c0d1a49dcc9978",
+      "extraLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lutviabdullah/neuroscience-machine-learning"
+        }
+      ],
+      "lastEditedTime": 1798287741625
     }
   ],
   "skills": {
@@ -780,5 +851,17 @@
     }
   ],
   "learningResources": [],
+  "libraryResources": [
+    {
+      "id": "44169d3a-6f44-80ec-9f6d-ff9fa5feb860",
+      "title": "Machine Learning",
+      "url": "https://trail-syringa-042.notion.site/Machine-Learning-44169d3a6f4480ec9f6dff9fa5feb860"
+    },
+    {
+      "id": "44169d3a-6f44-80d7-8deb-d71b2401019a",
+      "title": "Microeconomics - Game Theory",
+      "url": "https://trail-syringa-042.notion.site/Microeconomics-Game-Theory-44169d3a6f4480d78debd71b2401019a"
+    }
+  ],
   "notionExperienceNotes": []
 }
