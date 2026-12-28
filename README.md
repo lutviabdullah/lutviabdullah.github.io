@@ -149,4 +149,50 @@ lutviabdullah.github.io/
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="
+  <img src="https://img.shields.io/badge/HTML5-FADADD?style=flat-square&logo=html5&logoColor=433A4D" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-E6E0F8?style=flat-square&logo=css3&logoColor=433A4D" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-FCE7B2?style=flat-square&logo=javascript&logoColor=433A4D" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Notion_Sync-F7C6D9?style=flat-square&logo=notion&logoColor=433A4D" alt="Notion"/>
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-D4ECFC?style=flat-square&logo=cloudflareworkers&logoColor=433A4D" alt="Cloudflare Workers"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-C9F2E3?style=flat-square&logo=githubactions&logoColor=433A4D" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/GitHub_Pages-FCEEF5?style=flat-square&logo=github&logoColor=433A4D" alt="GitHub Pages"/>
+</p>
+
+---
+
+## ✨ Highlighted Projects
+
+| Project | Focus | Link / Stack |
+| :--- | :--- | :--- |
+| **Nutrio** | Nutrition & sustainability platform (SEAMEO RECFON 2026 Top 30 Finalist) | [Live App](https://nutrioappsux-34xa.vercel.app) |
+| **E-Commerce Sales Funnel** | Funnel & channel conversion analytics | [GitHub SQL](https://github.com/lutviabdullah/SQL) · PostgreSQL · Looker Studio |
+| **Clinic & Pharmacy Dashboard** | Inventory management web app | FastAPI · Vue 3 Composition API |
+| **Cognitive Neuroscience & ML** | Predictive coding / EEG & behavioral epidemiology | R |
+| **Smart Hospital Ward & I-MEALTH** | Health telemetry IoT prototypes | ESP32 · MicroPython · Wokwi |
+
+---
+
+<details>
+<summary><b>🌷 Quick Local Preview</b></summary>
+
+Karena ini situs statis (`index.html`, `styles.css`, `script.js`), jalankan server lokal dari root folder repo:
+
+```bash
+git clone [https://github.com/lutviabdullah/lutviabdullah.github.io.git](https://github.com/lutviabdullah/lutviabdullah.github.io.git)
+cd lutviabdullah.github.io
+python3 -m http.server 8000
+```
+
+Lalu buka `http://localhost:8000` di browser.
+
+</details>
+
+---
+
+<div align="center">
+
+<sub>Made with 🍓, pastel pink vibes, and lots of data by <b><a href="https://github.com/lutviabdullah">Lutvi Abdullah</a></b></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E6E0F8,50:FCEEF5,100:FADADD&height=110&section=footer" width="100%" alt="Footer Wave"/>
+
+</div>
