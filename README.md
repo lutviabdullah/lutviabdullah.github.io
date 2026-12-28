@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Wave · Pastel Pink -> Blush -> Lavender -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FADADD,55:FCEEF5,100:E6E0F8&height=190&section=header&text=Lutvi%20Abdullah&fontSize=44&fontColor=433A4D&fontAlignY=38&desc=Portfolio%20%C2%B7%20Data%20Analytics%20%C2%B7%20Health%20%26%20ESG%20%F0%9F%8D%93&descSize=16&descAlignY=58&descColor=6B5870" width="100%" alt="Lutvi Abdullah Header Banner"/>
+<img src="./assets/header-banner.svg" width="100%" alt="Lutvi Abdullah Header Banner"/>
 
 <p>
   <strong>✨ Welcome to my pastel-toned portfolio hub!</strong><br/>
